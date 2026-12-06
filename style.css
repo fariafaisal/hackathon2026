@@ -1,0 +1,243 @@
+
+/* Global */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #142b50;
+}
+
+
+/* Navbar */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    border-bottom: 1px solid #eee;
+}
+
+header h2 {
+    font-size: 28px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+}
+
+button {
+    background-color: #168b68;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+/* Home Section */
+
+.home {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 50px;
+    background-color: #f8fbfa;
+}
+
+.content {
+    width: 50%;
+}
+
+.content h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.content p {
+    color: gray;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.house {
+    width: 45%;
+    text-align: right;
+}
+
+.house img {
+    width: 350px;
+    height: 300px;
+    object-fit: contain;
+}
+
+
+/* Explore Services */
+
+.services {
+    text-align: center;
+    padding: 60px 40px;
+}
+
+.services h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.services > p {
+    color: gray;
+    margin-bottom: 50px;
+}
+
+.boxes {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.box {
+    width: 25%;
+    text-align: left;
+}
+
+.box img {
+    width: 75px;
+    height: 75px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.box h3 {
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+.box p {
+    color: gray;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+/* Popular Services */
+
+.popular {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.popular h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.popular > p {
+    color: gray;
+    margin-bottom: 40px;
+}
+
+.popular-boxes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    width: 200px;
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 10px;
+}
+
+.service-card img {
+    width: 100px;
+    height: 80px;
+    object-fit: cover;
+    display: block;
+    margin: auto;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    margin-bottom: 10px;
+}
+
+.service-card p {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #142b50;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+footer p {
+    margin-top: 10px;
+}
+
+
+/* Mobile */
+
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .home {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .content {
+        width: 100%;
+    }
+
+    .house {
+        width: 100%;
+        text-align: center;
+        margin-top: 30px;
+    }
+
+    .house img {
+        max-width: 100%;
+    }
+
+    .boxes {
+        flex-wrap: wrap;
+    }
+
+    .box {
+        width: 45%;
+    }
+
+}
+
+
